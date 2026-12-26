@@ -1,0 +1,120 @@
+# LavaSMP Configuration
+server-region: "NA West"
+keyall-interval-seconds: 3600
+rtp-cooldown-seconds: 0
+rtp-warmup-seconds: 5
+starting-balance: 1000.0
+rtp-radius: 5000
+max-homes: 5
+
+# Shop items: material, buy-price, sell-price (set buy <= 0 to disable buying, sell <= 0 to disable selling)
+shop:
+  COBBLESTONE:
+    name: "Cobblestone"
+    buy: 2.0
+    sell: 0.5
+    amount: 16
+  OAK_LOG:
+    name: "Oak Log"
+    buy: 8.0
+    sell: 2.0
+    amount: 16
+  COAL:
+    name: "Coal"
+    buy: 12.0
+    sell: 4.0
+    amount: 8
+  IRON_INGOT:
+    name: "Iron Ingot"
+    buy: 25.0
+    sell: 8.0
+    amount: 4
+  GOLD_INGOT:
+    name: "Gold Ingot"
+    buy: 40.0
+    sell: 15.0
+    amount: 4
+  DIAMOND:
+    name: "Diamond"
+    buy: 250.0
+    sell: 100.0
+    amount: 1
+  EMERALD:
+    name: "Emerald"
+    buy: 150.0
+    sell: 60.0
+    amount: 1
+  NETHERITE_INGOT:
+    name: "Netherite Ingot"
+    buy: 2000.0
+    sell: 750.0
+    amount: 1
+  GOLDEN_APPLE:
+    name: "Golden Apple"
+    buy: 180.0
+    sell: 45.0
+    amount: 1
+  ENDER_PEARL:
+    name: "Ender Pearl"
+    buy: 60.0
+    sell: 15.0
+    amount: 4
+  OBSIDIAN:
+    name: "Obsidian"
+    buy: 45.0
+    sell: 10.0
+    amount: 4
+  COOKED_BEEF:
+    name: "Steak"
+    buy: 10.0
+    sell: 2.5
+    amount: 8
+  TOTEM_OF_UNDYING:
+    name: "Totem of Undying"
+    buy: 1500.0
+    sell: 350.0
+    amount: 1
+  END_CRYSTAL:
+    name: "End Crystal"
+    buy: 500.0
+    sell: 100.0
+    amount: 1
+
+# Shard Shop items: cost in shards
+shardshop:
+  COMMON_KEY:
+    material: TRIPWIRE_HOOK
+    name: "&6Common Crate Key"
+    cost: 10
+    amount: 1
+    type: KEY
+  TOTEM_OF_UNDYING:
+    material: TOTEM_OF_UNDYING
+    name: "&eTotem of Undying"
+    cost: 15
+    amount: 1
+    type: ITEM
+  NETHERITE_INGOT:
+    material: NETHERITE_INGOT
+    name: "&5Netherite Ingot"
+    cost: 20
+    amount: 1
+    type: ITEM
+  ENCHANTED_GOLDEN_APPLE:
+    material: ENCHANTED_GOLDEN_APPLE
+    name: "&dEnchanted Golden Apple"
+    cost: 25
+    amount: 1
+    type: ITEM
+  ELYTRA:
+    material: ELYTRA
+    name: "&bElytra"
+    cost: 75
+    amount: 1
+    type: ITEM
+  EXPERIENCE_BOTTLE:
+    material: EXPERIENCE_BOTTLE
+    name: "&aXP Bottles x16"
+    cost: 5
+    amount: 16
+    type: ITEM

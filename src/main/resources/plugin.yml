@@ -1,0 +1,116 @@
+name: LavaSMP
+version: 1.0.0
+main: com.lavasmp.LavaSMP
+api-version: '1.21'
+author: LavaSMP
+description: DonutSMP-style SMP plugin for Paper 1.21.x with Java + Bedrock (Geyser/Floodgate) GUI support.
+
+permissions:
+  lavasmp.admin:
+    description: Grants access to LavaSMP admin commands.
+    default: op
+
+commands:
+  scoreboard:
+    description: Toggle the LavaSMP sidebar scoreboard.
+    aliases: [sb]
+    usage: /scoreboard
+  bal:
+    description: Check your or another player's balance.
+    aliases: [balance, money]
+    usage: /bal [player]
+  baltop:
+    description: View the richest players.
+    aliases: [balancetop, topbal]
+    usage: /baltop
+  pay:
+    description: Pay another player money.
+    usage: /pay <player> <amount>
+  shop:
+    description: Open the LavaSMP item shop GUI.
+    usage: /shop
+  sell:
+    description: Sell items from your hand or inventory.
+    usage: /sell [hand|all]
+  shardshop:
+    description: Open the LavaSMP shard shop GUI.
+    aliases: [shards, sshop]
+    usage: /shardshop
+  ah:
+    description: Open the Auction House GUI.
+    aliases: [auction, auctionhouse]
+    usage: /ah
+  ahsell:
+    description: List your held item on the Auction House.
+    usage: /ahsell <price>
+  orders:
+    description: Open buy orders GUI or create an order.
+    usage: /orders [create <material> <amount> <priceEach>]
+  rtp:
+    description: Randomly teleport in the overworld.
+    aliases: [wild]
+    usage: /rtp
+  sethome:
+    description: Set a home at your current location.
+    usage: /sethome [name]
+  home:
+    description: Teleport to one of your homes.
+    usage: /home [name]
+  delhome:
+    description: Delete one of your homes.
+    usage: /delhome [name]
+  tpa:
+    description: Request to teleport to a player.
+    usage: /tpa <player>
+  tpahere:
+    description: Request a player to teleport to you.
+    usage: /tpahere <player>
+  tpaccept:
+    description: Accept a pending teleport request.
+    aliases: [tpyes]
+    usage: /tpaccept
+  tpadeny:
+    description: Deny a pending teleport request.
+    aliases: [tpno]
+    usage: /tpadeny
+  spawn:
+    description: Teleport to server spawn.
+    usage: /spawn
+  warp:
+    description: Open warps GUI or teleport to a warp.
+    aliases: [warps]
+    usage: /warp [name]
+  afk:
+    description: Toggle AFK status or teleport to AFK warp if set.
+    usage: /afk
+  team:
+    description: Manage your SMP team.
+    usage: /team <create|invite|join|leave|chat|info>
+  nv:
+    description: Toggle night vision.
+    aliases: [nightvision]
+    usage: /nv
+  phantom:
+    description: Toggle phantom spawning for yourself.
+    usage: /phantom
+  settings:
+    description: Open your LavaSMP settings GUI.
+    usage: /settings
+  stats:
+    description: View your or another player's stats.
+    usage: /stats [player]
+  pearl:
+    description: Ender pearl stasis helper.
+    usage: /pearl [save|pull|clear|status]
+  lavagive:
+    description: Give a player money, shards, or crate keys.
+    permission: lavasmp.admin
+    usage: /lavagive <player> <money|shards|key> <amount>
+  setspawn:
+    description: Set the server spawn location.
+    permission: lavasmp.admin
+    usage: /setspawn
+  setwarp:
+    description: Create or update a server warp.
+    permission: lavasmp.admin
+    usage: /setwarp <name>
